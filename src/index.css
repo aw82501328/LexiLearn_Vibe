@@ -1,0 +1,32 @@
+:root {
+  --bg: #0f1220;
+  --bg-soft: #1a1e33;
+  --card: #1e2338;
+  --border: #2c3350;
+  --text: #eef0f8;
+  --text-dim: #9aa3c0;
+  --accent: #6c7cff;
+  --accent-2: #9b5cff;
+  --danger: #ff6b7a;
+  --success: #3ecf8e;
+
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 50% -10%, #1b2140 0%, var(--bg) 60%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
